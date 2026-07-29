@@ -1,0 +1,17 @@
+# URL patterns blocked in Firefox only — one per line, # for comments.
+#
+# These exist because DNS cannot do this. Pi-hole and /etc/hosts resolve
+# hostnames and never see the path, so there is no way to block youtube.com/shorts
+# without blocking all of YouTube. Firefox's policy filter matches full URLs,
+# so it can. Safari and native apps are NOT covered by these.
+#
+# Syntax is Mozilla match patterns: <scheme>://<host>/<path>
+# "*.youtube.com" matches youtube.com and every subdomain.
+
+# YouTube Shorts — the feed, not the site. Regular videos and music are untouched.
+#
+# CONFIRMED LIMITATION: this only fires on direct navigation (pasted link, link
+# from another app). Clicking a Short from inside YouTube is client-side routing
+# with no top-level document load, so the filter never sees it. Worth keeping for
+# the direct case, but an extension is what actually kills the feed.
+*://*.youtube.com/shorts/*

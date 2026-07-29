@@ -1,0 +1,6 @@
+# A copy of your real /etc/hosts, made on first run.
+hosts.backup
+
+__pycache__/
+*.pyc
+*.log

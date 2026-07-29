@@ -1,0 +1,19 @@
+# goofy blocklist — one domain per line, # for comments.
+# www. and IPv6 variants are generated automatically. Do not add "http://".
+# Adding an entry takes effect on the next `block on` / `block add`.
+
+x.com
+twitter.com
+facebook.com
+instagram.com
+tiktok.com
+threads.com
+threads.net
+snapchat.com
+pinterest.com
+tumblr.com
+bsky.app
+mastodon.social
+reddit.com
+# Uncommenting this blocks all of LinkedIn, messages and job pages included.
+linkedin.com
